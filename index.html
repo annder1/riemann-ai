@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="RIEMANN AI — niezależny projekt eksperymentalnej matematyki. Analiza liczb pierwszych, funkcji dzeta Riemanna i numerycznych metod badawczych.">
+<title>RIEMANN AI — Experimental Mathematics</title>
+<style>
+:root {
+  --bg: #0a1019;
+  --panel: #121e2c;
+  --text: #edf4fa;
+  --muted: #9aabba;
+  --accent: #55d6c2;
+  --line: #263849;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Segoe UI, Arial, sans-serif;
+  line-height: 1.65;
+}
+a { color: inherit; text-decoration: none; }
+.container { width: min(1080px, 90%); margin: auto; }
+nav {
+  display: flex; justify-content: space-between;
+  align-items: center; padding: 23px 0;
+  border-bottom: 1px solid var(--line);
+}
+.logo { font-weight: 800; letter-spacing: 3px; color: var(--accent); }
+.navlinks { display: flex; gap: 22px; color: var(--muted); font-size: 14px; }
+.hero { padding: 100px 0 75px; max-width: 800px; }
+.tag {
+  color: var(--accent); letter-spacing: 3px;
+  font-size: 12px; font-weight: bold;
+}
+h1 { font-size: clamp(42px, 7vw, 76px); line-height: 1.05; margin: 20px 0; }
+h1 span { color: var(--accent); }
+p { color: var(--muted); }
+.hero p { font-size: 19px; max-width: 680px; }
+.buttons { display: flex; gap: 13px; flex-wrap: wrap; margin-top: 30px; }
+.btn {
+  display: inline-block; padding: 13px 22px;
+  border-radius: 7px; font-weight: 700;
+  background: var(--accent); color: #07151a;
+}
+.btn.secondary {
+  background: transparent; color: var(--text);
+  border: 1px solid var(--line);
+}
+section { padding: 65px 0; border-top: 1px solid var(--line); }
+h2 { font-size: 30px; margin: 0 0 15px; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 16px; margin-top: 30px;
+}
+.card {
+  background: var(--panel); border: 1px solid var(--line);
+  padding: 23px; border-radius: 12px;
+}
+.card h3 { margin-top: 0; color: var(--accent); }
+.stat { font-size: 32px; font-weight: 800; color: var(--accent); }
+.small { font-size: 13px; color: var(--muted); }
+.notice {
+  border-left: 3px solid var(--accent);
+  padding: 15px 20px; background: var(--panel);
+  color: var(--muted); margin-top: 25px;
+}
+footer { padding: 35px 0; color: var(--muted); font-size: 13px; }
+@media(max-width:600px) {
+  .navlinks { gap: 10px; font-size: 12px; }
+  .hero { padding: 65px 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<nav>
+  <div class="logo">RIEMANN AI</div>
+  <div class="navlinks">
+    <a href="#project">Projekt</a>
+    <a href="#research">Badania</a>
+    <a href="#support">Wsparcie</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="tag">INDEPENDENT MATHEMATICAL RESEARCH PROJECT</div>
+  <h1>Exploring the<br><span>Prime Universe.</span></h1>
+  <p>
+    RIEMANN AI to niezależny projekt programistyczny
+    poświęcony eksperymentalnej analizie liczb pierwszych,
+    funkcji dzeta Riemanna i zagadnień teorii liczb.
+  </p>
+  <div class="buttons">
+    <a class="btn" href="#research">Poznaj wyniki</a>
+    <a class="btn secondary" href="#support">Wesprzyj projekt</a>
+  </div>
+</header>
+
+<section id="project">
+  <div class="tag">01 / O PROJEKCIE</div>
+  <h2>Matematyka. Kod. Eksperyment.</h2>
+  <p>
+    Celem RIEMANN AI jest budowa narzędzia do wykonywania
+    obliczeń numerycznych, analizowania rozkładu liczb pierwszych
+    i wizualizowania wybranych właściwości funkcji dzeta Riemanna.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <h3>Prime Analysis</h3>
+      <p>Generowanie liczb pierwszych i badanie odstępów między nimi.</p>
+    </div>
+    <div class="card">
+      <h3>Zeta Function</h3>
+      <p>Numeryczne obliczanie wybranych nietrywialnych zer funkcji dzeta.</p>
+    </div>
+    <div class="card">
+      <h3>Visualization</h3>
+      <p>Wykresy, raporty i porównania matematyczne.</p>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="tag">02 / EXPERIMENTAL RESULTS</div>
+  <h2>Pierwsze wyniki obliczeń</h2>
+  <p>Przykładowe wyniki uzyskane przez silnik RIEMANN AI 3.0 dla liczb do 1 000 000.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="stat">78 498</div>
+      <div>Liczb pierwszych do miliona</div>
+    </div>
+    <div class="card">
+      <div class="stat">114</div>
+      <div>Największa zaobserwowana luka</div>
+    </div>
+    <div class="card">
+      <div class="stat">8 169</div>
+      <div>Par bliźniaczych liczb pierwszych</div>
+    </div>
+    <div class="card">
+      <div class="stat">10</div>
+      <div>Obliczonych pierwszych nietrywialnych zer</div>
+    </div>
+  </div>
+  <div class="notice">
+    Wyniki pochodzą z eksperymentu numerycznego dla podanego zakresu.
+    Nie stanowią dowodu hipotezy Riemanna ani żadnego nowego twierdzenia.
+  </div>
+</section>
+
+<section>
+  <div class="tag">03 / ROADMAP</div>
+  <h2>Co dalej?</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>01 — Application</h3>
+      <p>Rozwijanie interfejsu Windows i wygody obsługi programu.</p>
+    </div>
+    <div class="card">
+      <h3>02 — Research</h3>
+      <p>Więcej testów, dokładniejsze obliczenia i walidacja wyników.</p>
+    </div>
+    <div class="card">
+      <h3>03 — Community</h3>
+      <p>Publikowanie postępów i zbieranie opinii społeczności matematycznej.</p>
+    </div>
+  </div>
+</section>
+
+<section id="support">
+  <div class="tag">04 / SUPPORT THE PROJECT</div>
+  <h2>Pomóż rozwijać RIEMANN AI.</h2>
+  <p>
+    Projekt jest rozwijany niezależnie. Dobrowolne wsparcie
+    pomoże finansować dalszy rozwój oprogramowania, testy,
+    dokumentację i publikowanie wyników.
+  </p>
+  <div class="buttons">
+    <a class="btn" href="mailto:CONTACT_EMAIL_HERE?subject=RIEMANN%20AI">
+      Skontaktuj się
+    </a>
+  </div>
+  <p class="small">
+    Link do dobrowolnych wpłat zostanie dodany po uruchomieniu
+    oficjalnego profilu wsparcia.
+  </p>
+</section>
+
+<footer>
+  <div class="logo">RIEMANN AI</div>
+  <p>Independent experimental mathematics project.</p>
+  <p>Wyniki numeryczne nie zastępują formalnych dowodów matematycznych.</p>
+  <p>© 2026 RIEMANN AI Project</p>
+</footer>
+</div>
+</body>
+</html>
